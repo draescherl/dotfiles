@@ -77,6 +77,10 @@ warning_threshold = 20
     [battery.device."/org/freedesktop/UPower/devices/battery_hidpp_battery_0"]
     warning_threshold = 20
 
+[brightness]
+enable_ddcutil = true
+sync_all_monitors = true
+
 [control_center]
 sidebar = "compact"
 sidebar_section = "compact"
