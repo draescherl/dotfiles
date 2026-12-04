@@ -44,7 +44,7 @@ set $nine ccedilla
 set $ten agrave
 
 # --- Applications ------------------------------------------------------
-set $files nautilus -w
+set $files luciole
 set $term alacritty
 
 # --- Focus & Decorations -----------------------------------------------
