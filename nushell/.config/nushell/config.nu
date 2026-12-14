@@ -15,7 +15,7 @@ $env.config.hooks.pre_prompt ++= [{||
 }]
 
 $env.config.show_banner = false
-$env.config.keybindings = [
+$env.config.keybindings ++= [
     {
         name: accept_suggestion
         modifier: control
