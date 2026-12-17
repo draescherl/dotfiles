@@ -1,0 +1,139 @@
+[general]
+autostart = ["noctalia", "wl-clip-persist --clipboard regular"]
+
+[events]
+lid_close = "umbriel msg output-disable eDP-1"
+lid_open = "umbriel msg output-enable eDP-1"
+
+[output."Micro-Star Int'l Co., Ltd. MPG 341QR X36 0x01010101"]
+mode = "3440x1440@240"
+position = [0, 0]
+focus_at_startup = true
+hdr = "auto"
+
+[output."iiyama Corporation PL2492H 11511839A3401"]
+mode = "1920x1080@75"
+position = [3440, 0]
+transform = "270"
+
+[input]
+middle_click_paste = false
+
+[input.keyboard]
+layout = "fr"
+
+[input.touchpad]
+disable_while_typing = true
+tap = true
+natural_scroll = true
+accel_profile = "flat"
+sensitivity = 0.8
+
+[input.mouse]
+natural_scroll = false
+accel_profile = "flat"
+sensitivity = -0.2
+
+[input.cursor]
+theme = "Adwaita"
+size = 24
+
+[appearance]
+border_width = 3
+corner_radius = 5
+
+[appearance.blur]
+passes = 2
+radius = 2
+
+[layout]
+gap = 5
+
+[keybinds]
+# Menu, clipboard, lock, notifications, screenshot
+"Mod+M" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Shift+V" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+O" = "spawn noctalia msg panel-toggle session"
+"Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
+"Mod+Shift+C" = "spawn noctalia msg notification-clear-history"
+"Mod+Shift+S" = "spawn noctalia msg screenshot-region --annotate"
+
+# Audio
+"Shift+XF86AudioMute" = { action = "spawn noctalia msg mic-mute", repeat = false }
+"XF86AudioLowerVolume" = "spawn noctalia msg volume-down"
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", repeat = false }
+"XF86AudioRaiseVolume" = "spawn noctalia msg volume-up"
+
+# Brightness
+"XF86MonBrightnessDown" = "spawn noctalia msg brightness-down"
+"XF86MonBrightnessUp" = "spawn noctalia msg brightness-up"
+
+# Applications
+"Mod+Return" = { action = "spawn alacritty", repeat = false }
+"Mod+F" = { action = "spawn luciole", repeat = false }
+
+# Focus
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+"Mod+Shift+H" = "window-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "window-move-right"
+
+# Layout
+"Mod+T" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Z" = { action = "window-toggle-fullscreen", repeat = false }
+
+# Floating
+"Mod+Ctrl+Space" = { action = "window-toggle-pinned", repeat = false }
+"Mod+Shift+Space" = { action = "window-toggle-floating", repeat = false }
+"Mod+Space" = { action = "window-focus-switch-floating", repeat = false }
+
+# Resizing
+"Mod+R" = { action = "submap resize", repeat = false }
+"submap[resize],H" = "window-modify-primary-extent +0.02"
+"submap[resize],L" = "window-modify-primary-extent -0.02"
+"submap[resize],K" = "window-modify-secondary-extent +0.02"
+"submap[resize],J" = "window-modify-secondary-extent -0.02"
+"submap[resize],Return" = "submap reset"
+"submap[resize],Escape" = "submap reset"
+"submap[resize],Mod+R" = "submap reset"
+
+# Workspaces (AZERTY number row)
+"Mod+ampersand" = "workspace-switch 1 --create"
+"Mod+eacute" = "workspace-switch 2 --create"
+"Mod+quotedbl" = "workspace-switch 3 --create"
+"Mod+apostrophe" = "workspace-switch 4 --create"
+"Mod+parenleft" = "workspace-switch 5 --create"
+"Mod+minus" = "workspace-switch 6 --create"
+"Mod+egrave" = "workspace-switch 7 --create"
+"Mod+underscore" = "workspace-switch 8 --create"
+"Mod+ccedilla" = "workspace-switch 9 --create"
+"Mod+agrave" = "workspace-switch 10 --create"
+"Mod+Shift+ampersand" = "window-move-to-workspace-silent 1 --create"
+"Mod+Shift+eacute" = "window-move-to-workspace-silent 2 --create"
+"Mod+Shift+quotedbl" = "window-move-to-workspace-silent 3 --create"
+"Mod+Shift+apostrophe" = "window-move-to-workspace-silent 4 --create"
+"Mod+Shift+parenleft" = "window-move-to-workspace-silent 5 --create"
+"Mod+Shift+minus" = "window-move-to-workspace-silent 6 --create"
+"Mod+Shift+egrave" = "window-move-to-workspace-silent 7 --create"
+"Mod+Shift+underscore" = "window-move-to-workspace-silent 8 --create"
+"Mod+Shift+ccedilla" = "window-move-to-workspace-silent 9 --create"
+"Mod+Shift+agrave" = "window-move-to-workspace-silent 10 --create"
+"Mod+Ctrl+Shift+L" = "workspace-move-to-output-right"
+"Mod+Ctrl+Shift+H" = "workspace-move-to-output-left"
+"Mod+Ctrl+Shift+J" = "workspace-move-to-output-down"
+"Mod+Ctrl+Shift+K" = "workspace-move-to-output-up"
+
+# Session
+"Mod+Shift+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+R" = { action = "config-reload", repeat = false }
+
+# Scratchpad
+"Mod+Shift+P" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+P" = "scratchpad-toggle"
+
+# Turn off laptop screen (useful for docking it with lid closed)
+"Mod+Shift+N" = { action = "output-toggle eDP-1", allow_when_locked = true, repeat = false }
