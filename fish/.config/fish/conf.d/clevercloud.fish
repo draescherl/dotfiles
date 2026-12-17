@@ -1,4 +1,6 @@
 alias ccssh="ssh BASTION"
+abbr dbsup "sudo systemctl start wg-quick-dbs2.service"
+abbr dbsdown "sudo systemctl stop wg-quick-dbs2.service"
 
 function ccbackup
     # Fetch all secrets in a single 1Password call, then split into env vars.
