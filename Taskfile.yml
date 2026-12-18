@@ -13,7 +13,6 @@ vars:
     - bat
     - clangd
     - claude
-    - direnv
     - fish
     - git
     - ideavim
