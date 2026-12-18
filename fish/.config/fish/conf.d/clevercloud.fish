@@ -1,4 +1,8 @@
 alias ccssh="ssh BASTION"
+
+abbr workup "sudo systemctl start wg-quick-work.service"
+abbr workdown "sudo systemctl stop wg-quick-work.service"
+
 abbr dbsup "sudo systemctl start wg-quick-dbs2.service"
 abbr dbsdown "sudo systemctl stop wg-quick-dbs2.service"
 
